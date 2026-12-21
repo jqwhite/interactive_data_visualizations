@@ -8,8 +8,8 @@ I designed these seven notebooks for the University of Michigan’s Master of Ap
 
 [![Payments by vendor county across Michigan, alongside three agencies’ expenditures. Corrections spent 82% on contract and Health and Human Services spent 90% on contract.](showcase/michigan.svg)](https://observablehq.com/@jqwhite/2020-michigan-state-budget-expenditures-by-geographic-reg)
 
-- [**Spending by region**](https://observablehq.com/@jqwhite/2020-michigan-state-budget-expenditures-by-geographic-reg) — Shift-click two counties to compare payments to vendors based there. Switch to state House districts and try the list.
-- [**Spending by date and agency**](https://observablehq.com/@jqwhite/2020-michigan-state-budget-expenditures-by-agency) — Select Corrections, then Health and Human Services. Their totals are nearly identical. How much did each spend off contract?
+- [**Spending by region**](https://observablehq.com/@jqwhite/2020-michigan-state-budget-expenditures-by-geographic-reg) — Click one county, then Shift-click a second to compare payments to vendors based there. Switch to state House districts and click a name in the list to start a new comparison.
+- [**Spending by date and agency**](https://observablehq.com/@jqwhite/2020-michigan-state-budget-expenditures-by-agency) — Click the bar for Corrections, then Shift-click Health and Human Services. Their totals are nearly identical. How much did each spend off contract?
 
 ## Who gets a second appearance?
 
@@ -17,8 +17,8 @@ Marvel introduced 554 characters in 1993, its busiest year in this dataset. Of t
 
 [![New characters by year from 1935 to 2013. DC peaks at 303 in 2006 and Marvel at 554 in 1993.](showcase/comics.svg)](https://observablehq.com/@jqwhite/new-comic-book-characters-introduced-per-year)
 
-- [**Character debuts at DC and Marvel**](https://observablehq.com/@jqwhite/new-comic-book-characters-introduced-per-year) — Drag across the early 1990s in the upper charts to see the breakdown by gender below.
-- [**Gender, identity, and appearances**](https://observablehq.com/@jqwhite/gender-and-comic-book-character-attributes) — Pick a gender, alignment, or identity in the legends. Hover over a point to see who it is and how often they appeared.
+- [**Character debuts at DC and Marvel**](https://observablehq.com/@jqwhite/new-comic-book-characters-introduced-per-year) — DC introduced 209 characters in 1993. How many years separate the two publishers’ biggest peaks?
+- [**Gender, identity, and appearances**](https://observablehq.com/@jqwhite/gender-and-comic-book-character-attributes) — Who made more appearances, Batman or Spider-Man? Hover over the rightmost point in each plot to find out.
 
 ## What happened to Bob Ross’s burnt umber?
 
